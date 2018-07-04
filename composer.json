@@ -9,11 +9,13 @@
         "barryvdh/laravel-ide-helper": "v2.4.3",
         "databox/databox": "@stable",
         "fideloper/proxy": "^4.0",
+        "jwilsson/spotify-web-api-php": "^2.4",
         "laravel-frontend-presets/bulma": "v1.7.7",
         "laravel/framework": "5.6.*",
         "laravel/passport": "^6.0",
         "laravel/socialite": "^3.0",
-        "laravel/tinker": "^1.0"
+        "laravel/tinker": "^1.0",
+        "google/apiclient":"^2.0"
     },
     "require-dev": {
         "filp/whoops": "^2.0",

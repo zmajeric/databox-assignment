@@ -6,11 +6,10 @@
  * Time: 19:00
  */
 
-Route::group(['middleware' => ['api']], function () {
-    Route::get('/main', function (Request $request) {
-        return \App\Http\Controllers\MainController::GetServiceData();
-    });
-    Route::get('/redirect', function (Request $request) {
-        return $request->get('code');
-    });
-});
+Route::get('/forward/all', 'ForwardController@all');
+Route::get('/forward/fakedata/pushSellersOfTheDay', 'ForwardController@pushSellersOfTheDay');
+Route::get('/forward/fakedata/pushSellProgress/{units}', 'ForwardController@pushSellProgress')
+    ->middleware('is.number');
+Route::get('/forward/fakedata/pushProductsUnitsSold', 'ForwardController@pushProductsUnitsSold');
+Route::get('/forward/youtube/pushGeneralData/', 'ForwardController@pushGeneralData');
+Route::get('/forward/youtube/pushMostViewed/', 'ForwardController@pushMostViewed');

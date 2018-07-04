@@ -4,7 +4,7 @@ namespace App\Http\Middleware;
 
 use Closure;
 
-class OAuth
+class IsParameterNumber
 {
     /**
      * Handle an incoming request.
@@ -15,6 +15,8 @@ class OAuth
      */
     public function handle($request, Closure $next)
     {
+        if(!is_numeric($request->route()->parameter('units')))
+            return response(array("status"=>"error","description"=>"Parameter must be a value"));
         return $next($request);
     }
 }
