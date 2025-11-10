@@ -39,3 +39,19 @@ Configure laravel scheduling functionality with following command: ``artisan sch
 This will execute pushing from both APIs every minute. Configure that in 
 ``App\Console\Kernel::schedule()`` method. You'll also have to add cronjobs to your [server 
 setup](https://laravel.com/docs/5.6/scheduling#introduction).
+
+## Instructions
+
+The purpose of the task is to build basic databox integration that lets you extract metrics from a variety of source types and send them to Databox platform via Push API.
+
+### Your quest:
+* Get 5-10 metrics from two different APIs or other sources and push them into Databox
+* At least one of those services has to use OAuth 2 authorization
+* Min 50% unit test code coverage
+* Simple deployment (keep in mind that someone will have to run the code)
+* Periodic sending trigger
+
+### Other info:
+You can choose your preferred programming language and environment
+Start with http://developers.databox.com/ 
+
